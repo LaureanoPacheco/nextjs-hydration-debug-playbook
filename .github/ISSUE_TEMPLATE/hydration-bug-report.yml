@@ -1,0 +1,58 @@
+name: Hydration bug report
+about: Report a hydration mismatch pattern or fix
+labels: [hydration, bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing a hydration mismatch case. Please keep it minimal.
+  - type: input
+    id: next-version
+    attributes:
+      label: Next.js version
+      placeholder: "16.2.2"
+    validations:
+      required: true
+  - type: input
+    id: react-version
+    attributes:
+      label: React version
+      placeholder: "19.x"
+    validations:
+      required: true
+  - type: dropdown
+    id: router
+    attributes:
+      label: Router
+      options:
+        - App Router
+        - Pages Router
+        - Mixed
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: Paste the full hydration warning/error.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Link to a repo or paste the smallest component that reproduces the mismatch.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks done
+      options:
+        - label: Reproduced with `npm run build && npm run start`
+        - label: Tested with browser extensions disabled
+        - label: Checked for browser APIs during render
+        - label: Checked for Date/random/locale-generated output
+        - label: Checked for invalid HTML nesting
+        - label: Checked CDN/proxy HTML mutation

@@ -1,0 +1,21 @@
+{
+  "name": "nextjs-hydration-debug-playbook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A practical debugging playbook for Next.js hydration mismatches.",
+  "type": "module",
+  "scripts": {
+    "audit:hydration": "node scripts/hydration-audit.mjs ./app ./src ./pages ./components",
+    "audit:examples": "node scripts/hydration-audit.mjs ./examples"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "hydration",
+    "ssr",
+    "app-router",
+    "debugging",
+    "playbook"
+  ],
+  "license": "MIT"
+}
